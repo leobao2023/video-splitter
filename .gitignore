@@ -1,0 +1,23 @@
+# Compiled binaries & release archives (distributed via GitHub Releases)
+*.exe
+*.pdb
+dist/
+
+# Video files & sliced output folders (prevent accidental commit of local media)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.flv
+*.ts
+*.mts
+*.m2ts
+*.m4v
+*.mpg
+*.mpeg
+*.3gp
+*.vob
+*_切片*/
+批量合并切片*/
